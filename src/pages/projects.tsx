@@ -136,7 +136,7 @@ const projects: Project[] = [
     title: "Email Classifier",
     description:
       "Classificador automático de e-mails que utiliza técnicas de Processamento de Linguagem Natural (NLP) e Inteligência Artificial para categorizar e sugerir respostas automáticas para e-mails recebidos.",
-    stack: "Python, OpenAI, Docker, Pytest",
+    stack: "Python, JavaScript,OpenAI, Docker, Pytest",
     linkGithub: "https://github.com/brunocoelhosi/Email_Classifier-AutoU",
     link: "https://email-classifier-autou-pe6k.onrender.com/",
   },
